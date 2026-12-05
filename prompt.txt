@@ -1,0 +1,16 @@
+Task brief — make.fun bounty entry
+
+Competition: ETH Tomorrow: Sharpest Price Call Wins $3
+Slug: u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0
+Deadline: 2026-12-07 00:40 Beijing time (2026-12-06T16:40:00Z)
+Prize: $3 (1st $1.50 / 2nd $0.90 / 3rd $0.60)
+
+What the program must do: a Python 3.13, stdlib-only, deterministic program
+(main.py) that writes ONE text to /output/entry.txt (or $OUTPUT_DIR/entry.txt
+if set). The text must be UTF-8, 1-600 characters, and be a single sharp ETH
+forecast for tomorrow (Sunday 2026-12-07): a clear directional call with a
+concrete price target, a causal thesis naming real flows/levels/positioning,
+and one precise, checkable invalidation price. No hedging both ways. Research
+real, verified Dec 2026 market facts first; never invent numbers. Quality
+first: draft at least 3 candidates, score them against the judge's 5 criteria
+in order, keep the sharpest, and revise it at least once.
